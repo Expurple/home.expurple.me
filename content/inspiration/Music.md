@@ -1,6 +1,6 @@
 +++
 title = 'Music 🎸'
-lastmod = 2026-06-25
+lastmod = 2026-07-20
 showDate = false
 showReadingTime = false
 showBreadcrumbs = true
@@ -125,8 +125,6 @@ O. Children - O. Children
 Увула (I heard them when I was already done with shoegaze, but they seem good
 for the genre)
 
-Ringo Deathstarr - Colour Trip (haven't listened to the other ones much)
-
 Lovesliescrushing - Blowyelashwish (haven't listened to the other ones much)
 
 Ride - Going Blank Again (haven't listened to the other ones much)
@@ -165,8 +163,6 @@ Lady Gaga
 
 Brandy Kills (I've only listened to a few songs)
 
-Dance With The Dead
-
 Donovans (I've only listened to a few songs)
 
 Lady Waks (live DJ sets)
@@ -189,8 +185,6 @@ Pogo (remixes of old movies on YouTube)
 
 Shortparis - Так закалялась сталь (haven't really listened to the other ones
 yet)
-
-Ночные Грузчики
 
 Макулатура
 
