@@ -1,6 +1,6 @@
 +++
 title = 'Music 🎸'
-lastmod = 2026-07-20
+lastmod = 2026-09-02
 showDate = false
 showReadingTime = false
 showBreadcrumbs = true
@@ -47,8 +47,6 @@ Doom Side of the Moon – Doom Side of the Moon
 Roger Waters - Amused To Death (barely listened to the other ones)
 
 David Gilmour - Rattle That Lock (barely listened to the other ones)
-
-James Brown (selected songs with famous drums)
 
 Jeff Beck (live shows)
 
@@ -97,8 +95,6 @@ Mac DeMarco (haven't listened much after This Old Dog)
 Vulfpeck (get started on YouTube)
 
 ClownC0re (get started on YouTube)
-
-Owane (music videos on YouTube)
 
 First of October ("Album In A Day" series on YouTube)
 
@@ -179,6 +175,8 @@ Die Antwoord (music videos)
 
 DELTA ARTHUR (music videos on YouTube)
 
+DJ Stonik (music videos on YouTube)
+
 Horse The Band - R. Borlax (haven't listened to the other stuff)
 
 Pogo (remixes of old movies on YouTube)
@@ -194,8 +192,6 @@ Fredrik Thordendal's Special Defects - Sol Niger Within (I think, I've only
 listened to it one time 🙈)
 
 Incubus - Fungus Amongus (similarly)
-
-Rage Against the Machine
 
 Korn (mostly the 90s)
 
@@ -220,8 +216,6 @@ Mick Gordon (yeah, I've only heard a few songs from that Doom soundtrack)
 Nails - Abandon All Life (haven't listened to the other stuff)
 
 Slayer (mostly the hits)
-
-Alice In Chains
 
 Fear Factory
 
