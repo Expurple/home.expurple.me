@@ -2,6 +2,7 @@
 title = 'Agents Make Rebase a No-Brainer'
 tags = ['tech']
 date = 2026-09-10
+lastmod = 2026-09-10
 showToc = false
 summary = "You need to revise your Git strategy."
 +++
@@ -45,3 +46,8 @@ useful to mention when discussing capabilities of agents.
 ## Related reading
 
 - ["Semantic Rebase"](https://www.peterjthomson.com/2026/01/semantic-rebase/)
+
+## Discuss
+
+- [{{< icon "hackernews" >}} Hacker
+  News](https://news.ycombinator.com/item?id=49635160)
