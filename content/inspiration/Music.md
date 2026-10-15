@@ -1,6 +1,6 @@
 +++
 title = 'Music 🎸'
-lastmod = 2026-09-02
+lastmod = 2026-10-15
 showDate = false
 showReadingTime = false
 showBreadcrumbs = true
@@ -48,8 +48,6 @@ Roger Waters - Amused To Death (barely listened to the other ones)
 
 David Gilmour - Rattle That Lock (barely listened to the other ones)
 
-Jeff Beck (live shows)
-
 Yussef Dayes (I've only seen a few live videos on YouTube)
 
 Benny Greb (live videos on YouTube)
@@ -69,8 +67,6 @@ DJ Krush - Krush (I've barely listened to the other stuff)
 Ленинград (haven't listened much)
 
 Алла Пугачева - Зеркало Души (haven't listened much)
-
-Bruno Mars (haven't listened much, but it's a relatively good pop)
 
 ABBA
 
@@ -192,8 +188,6 @@ Fredrik Thordendal's Special Defects - Sol Niger Within (I think, I've only
 listened to it one time 🙈)
 
 Incubus - Fungus Amongus (similarly)
-
-Korn (mostly the 90s)
 
 Breaking Benjamin (selected songs)
 
