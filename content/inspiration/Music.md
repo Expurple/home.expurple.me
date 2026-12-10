@@ -1,6 +1,6 @@
 +++
 title = 'Music 🎸'
-lastmod = 2026-10-15
+lastmod = 2026-12-10
 showDate = false
 showReadingTime = false
 showBreadcrumbs = true
@@ -78,8 +78,6 @@ Hiromi Uehara (live videos on YouTube)
 
 Esperanza Spalding - Esperanza (haven't listened to the other ones yet)
 
-mintfunic
-
 Snarky Puppy - We Like It Here
 
 MDM - Sugar Dynamite
@@ -118,8 +116,6 @@ O. Children - O. Children
 for the genre)
 
 Lovesliescrushing - Blowyelashwish (haven't listened to the other ones much)
-
-Ride - Going Blank Again (haven't listened to the other ones much)
 
 ПТВП (haven't listened to them much, but the music is good, feels alive)
 
