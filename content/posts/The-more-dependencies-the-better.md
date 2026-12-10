@@ -50,11 +50,17 @@ one](https://www.reddit.com/r/rust/comments/1qjvdd9/comment/o12hn80/?context=3):
 > It's all about modularity. And sometimes, about semver independence. A crate
 > is a unit of code. Not a unit of governance.
 
-I hope the main idea is clear. A large number of distinct dependencies doesn't
-necessarily imply supply chain hell, and is even beneficial in many ways.
+I hope the main idea is clear. A large number of distinct dependencies [^1]
+doesn't necessarily imply bloat or supply chain hell, and is even beneficial in
+many ways.
 
-Note that these separate packages don't have to live in separate repos. In fact,
-you'll often find me advocating for monorepos. But that's a separate story.
+We need to shift our "bloat" discussions towards the total lines of code. We
+need to shift our "supply chain" discussions towards the number of distinct
+maintainers we trust.
+
+[^1]: Note that these separate packages don't have to live in separate repos. In
+fact, you'll often find me advocating for monorepos. But that's a separate
+story.
 
 ---
 
