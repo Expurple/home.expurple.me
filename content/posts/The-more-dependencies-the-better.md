@@ -2,6 +2,7 @@
 title = 'The More Dependencies, the Better'
 tags = ["open source", "rust", "tech"]
 date = 2026-12-10
+lastmod = 2026-12-10
 showToc = false
 summary = "After stripping down the standard library, I radicalized even further."
 +++
@@ -54,3 +55,12 @@ necessarily imply supply chain hell, and is even beneficial in many ways.
 
 Note that these separate packages don't have to live in separate repos. In fact,
 you'll often find me advocating for monorepos. But that's a separate story.
+
+---
+
+## Discuss
+
+- [{{< icon "reddit" >}}
+  r/rust](https://www.reddit.com/r/rust/comments/1yhkmbk/the_more_dependencies_the_better_dmitrii/)
+- [{{< icon "reddit" >}}
+  r/programming](https://www.reddit.com/r/programming/comments/1yhkmp5/the_more_dependencies_the_better_dmitrii/)
