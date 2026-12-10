@@ -1,6 +1,6 @@
 +++
 title = 'Non-Profit FOSS Solves the Conflict of Interest'
-tags = ["tech"]
+tags = ["open source", "tech"]
 date = 2025-07-16
 lastmod = 2025-07-16
 summary = "The developers have no incentive to enshittify the app!"

@@ -1,6 +1,6 @@
 +++
 title = 'A Big Standard Library Is Overkill'
-tags = ["rust", "tech"]
+tags = ["open source", "rust", "tech"]
 date = 2026-07-02
 lastmod = 2026-07-02
 showToc = false

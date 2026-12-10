@@ -1,6 +1,6 @@
 +++
 title = 'The More Dependencies, the Better'
-tags = ["rust", "tech"]
+tags = ["open source", "rust", "tech"]
 date = 2026-12-10
 showToc = false
 summary = "After stripping down the standard library, I radicalized even further."

@@ -1,6 +1,6 @@
 +++
 title = 'How to Make an Open-Source Project Suit Your Needs'
-tags = ["tech"]
+tags = ["open source", "tech"]
 date = 2026-03-22
 lastmod = 2026-03-22
 summary = "To fork or not to fork? How to contribute substantial changes?"
